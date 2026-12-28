@@ -1,0 +1,183 @@
+{
+  "network": "Studionet",
+  "address": "0xCfB9552a5e79509898f3333C92d78A5F59487DBE",
+  "key": "0xa9986d11f823683ef9568a1050fed533c5ccbf14/1",
+  "deployment": {
+    "hash": "0x63a7e5eda31fb35c18b9c3d7be240412ee601f3fc2b34f899e492bccc23b3ca5",
+    "status": "FINALIZED",
+    "result": "FINISHED_WITH_RETURN",
+    "sender": "0xA9986d11f823683EF9568a1050FED533C5CCbF14"
+  },
+  "steps": [
+    {
+      "fn": "open_case",
+      "args": [
+        1
+      ],
+      "sender": "0xA9986d11f823683EF9568a1050FED533C5CCbF14",
+      "hash": "0x42d72c24cf28f719165c204e59750f0a74865fb0e85c84a9890fe8d00b76f938",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "routes": [
+          "DDD",
+          "DDH",
+          "DHD",
+          "DHH",
+          "DHC",
+          "HDD",
+          "HDH",
+          "HHD",
+          "HHH",
+          "HHC",
+          "HCH",
+          "HCC",
+          "CHD",
+          "CHH",
+          "CHC",
+          "CCH",
+          "CCC"
+        ],
+        "log": [],
+        "points": 0,
+        "status": "playing",
+        "used": []
+      }
+    },
+    {
+      "fn": "testify",
+      "args": [
+        "0xa9986d11f823683ef9568a1050fed533c5ccbf14/1",
+        0,
+        "At 9pm I saw Ivy standing at the Dock."
+      ],
+      "sender": "0xA9986d11f823683EF9568a1050FED533C5CCbF14",
+      "hash": "0x04aa6a9eb21aa9ac002d488c38479e1fc9fc8a8b5d511bafe9e657bff701db6c",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "routes": [
+          "DDD",
+          "DDH",
+          "DHD",
+          "DHH",
+          "DHC"
+        ],
+        "log": [
+          [
+            "At 9pm I saw Ivy standing at the Dock.",
+            "0",
+            "D",
+            "AT",
+            5,
+            4
+          ]
+        ],
+        "points": 4,
+        "status": "playing",
+        "used": [
+          "0"
+        ]
+      }
+    },
+    {
+      "fn": "testify",
+      "args": [
+        "0xa9986d11f823683ef9568a1050fed533c5ccbf14/1",
+        1,
+        "I personally saw Ivy at the Dock at 10pm."
+      ],
+      "sender": "0xA9986d11f823683EF9568a1050FED533C5CCbF14",
+      "hash": "0x69da4baf966ebb5ee249caff9952fc7d0b312107a5adfca1987abaf10536ddd6",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "routes": [
+          "DDD",
+          "DDH"
+        ],
+        "log": [
+          [
+            "At 9pm I saw Ivy standing at the Dock.",
+            "0",
+            "D",
+            "AT",
+            5,
+            4
+          ],
+          [
+            "I personally saw Ivy at the Dock at 10pm.",
+            "1",
+            "D",
+            "AT",
+            2,
+            4
+          ]
+        ],
+        "points": 8,
+        "status": "playing",
+        "used": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "fn": "testify",
+      "args": [
+        "0xa9986d11f823683ef9568a1050fed533c5ccbf14/1",
+        2,
+        "At 11pm I saw Ivy dancing inside the Hall."
+      ],
+      "sender": "0xA9986d11f823683EF9568a1050FED533C5CCbF14",
+      "hash": "0xca8cfc93eaec0d220f9040128190cf30e82874a649577d692b5d4094d41d929d",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "state": {
+        "routes": [
+          "DDH"
+        ],
+        "log": [
+          [
+            "At 9pm I saw Ivy standing at the Dock.",
+            "0",
+            "D",
+            "AT",
+            5,
+            4
+          ],
+          [
+            "I personally saw Ivy at the Dock at 10pm.",
+            "1",
+            "D",
+            "AT",
+            2,
+            4
+          ],
+          [
+            "At 11pm I saw Ivy dancing inside the Hall.",
+            "2",
+            "H",
+            "AT",
+            1,
+            4
+          ]
+        ],
+        "points": 12,
+        "status": "solved",
+        "used": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    }
+  ],
+  "browser": {
+    "hash": "0x49bec44aff5a465d84d899aeec4ae6f4b87a276d5b974614185a5026bac3132b",
+    "key": "0x2160f2a61cae9185f5789476856d46495f4c2348/608",
+    "status": "FINALIZED",
+    "result": "FINISHED_WITH_RETURN",
+    "sender": "0x2160F2a61CaE9185F5789476856D46495F4C2348"
+  }
+}

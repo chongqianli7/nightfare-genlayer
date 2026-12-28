@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nightfare • GenLayer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>◈ &nbsp; NIGHTFARE</b><small>GENLAYER &nbsp; / &nbsp; STUDIONET</small
+      ><select id="role" aria-label="Player">
+        <option>Detective A</option>
+        <option>Detective B</option>
+      </select>
+    </header>
+    <div class="hero">
+      <div>
+        <small>01 &nbsp; / &nbsp; THE LAST TRAIN</small>
+        <h1>Where was Ivy<i>?</i></h1>
+      </div>
+      <div class="row">
+        <input id="num" type="number" aria-label="Case number" /><button
+          class="hot"
+          id="create"
+        >
+          + Open case
+        </button>
+      </div>
+    </div>
+    <main>
+      <section>
+        <div class="row stats">
+          <div>ROUTES<b id="count"></b></div>
+          <div>NEXT TARGET<b id="target"></b></div>
+          <div>SCORE<b id="points"></b></div>
+        </div>
+        <svg
+          viewBox="0 0 530 275"
+          role="img"
+          aria-label="Possible journeys from 9 to 11 PM"
+        >
+          <path
+            d="M105 42H465M105 127H465M105 212H465M105 42V212M285 42V212M465 42V212"
+            stroke="#3a4858"
+            stroke-dasharray="3 4"
+          />
+          <g id="board"></g>
+          <circle
+            cx="105"
+            cy="42"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="105"
+            cy="127"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="105"
+            cy="212"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="285"
+            cy="42"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="285"
+            cy="127"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="285"
+            cy="212"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="465"
+            cy="42"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="465"
+            cy="127"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <circle
+            cx="465"
+            cy="212"
+            r="7"
+            fill="#0d151f"
+            stroke="#d1ff55"
+            stroke-width="3"
+          />
+          <text x="8" y="47">DOCK</text>
+          <text x="8" y="132">HALL</text>
+          <text x="8" y="217">CLUB</text>
+          <text x="84" y="254">9 PM</text>
+          <text x="262" y="254">10 PM</text>
+          <text x="444" y="254">11 PM</text>
+        </svg>
+        <p>
+          Ivy can stay put or move one stop per hour. No direct Dock ↔ Club.
+          Narrow the map to <strong>5 → 2 → 1</strong> routes in three turns.
+          Each miss costs a point per route. Zero ends the case.
+        </p>
+      </section>
+      <aside>
+        <small>WITNESS CHANNEL &nbsp; ●</small>
+        <h2>File testimony</h2>
+        <p id="hint"></p>
+        <textarea
+          id="line"
+          maxlength="360"
+          rows="4"
+          aria-label="Observation"
+          placeholder="At 9pm I saw Ivy on the Dock."
+        ></textarea
+        ><button class="hot" id="act">Submit testimony ↗</button>
+        <p>
+          State one sighting or definite absence at one station. Use each hour
+          once.
+        </p>
+        <div id="log"></div>
+        <details id="review" hidden>
+          <summary>Cross-examine a witness</summary>
+          <p>
+            Point out a specific error in the original wording. If upheld, this
+            line loses its points and the other turns are replayed.
+          </p>
+          <select id="which" aria-label="Testimony">
+            <option value="0">Line 1</option>
+            <option value="1">Line 2</option>
+            <option value="2">Line 3</option>
+          </select>
+          <textarea
+            maxlength="360"
+            rows="3"
+            id="objection"
+            aria-label="Objection"
+            placeholder="Which words undermine this reading?"
+          ></textarea
+          ><button id="challenge">File objection</button>
+        </details>
+      </aside>
+    </main>
+    <section class="lookup">
+      <div class="row">
+        <input aria-label="Public record key" id="key" /><button id="load">
+          Load / refresh</button
+        ><button id="example">Live example</button>
+      </div>
+      <button hidden id="forget">Stop tracking</button
+      ><output id="status" aria-live="polite"></output
+      ><output id="hash"></output
+      ><button hidden id="resume">Check transaction</button
+      ><small id="wallet"></small>
+    </section>
+    <footer>
+      GENLAYER STUDIONET · 0xCfB9552a5e79509898f3333C92d78A5F59487DBE<br />Disposable
+      tab wallets • closes with this tab • public test data only • never send
+      funds. Share the URL after a write.
+    </footer>
+    <script type="module" src="dist/app.js"></script>
+  </body>
+</html>
